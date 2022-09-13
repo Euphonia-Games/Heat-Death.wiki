@@ -1,5 +1,5 @@
-### PHYSIS
-![PHYSIS](https://github.com/Ph-ill/Heat-Death/raw/main/wiki/Solar%20System/PHYSIS.png)
+
+### ![PHYSIS](https://github.com/Ph-ill/Heat-Death/raw/main/wiki/Solar%20System/PHYSIS.png)
 ### ARIMASPEA
 ![ARIMASPEA](https://github.com/Ph-ill/Heat-Death/raw/main/wiki/Solar%20System/ARIMASPEA.png)
 ### KHORS
