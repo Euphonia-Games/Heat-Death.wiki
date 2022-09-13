@@ -11,6 +11,8 @@ Physis is the home of hero, after thousands of years of dropping temperatures on
 
 ***
 
+&nbsp;
+&nbsp;
 
 # ARIMASPEA
 <img align="left" width="200" height="200" src="https://github.com/Ph-ill/Heat-Death/raw/main/wiki/Solar%20System/ARIMASPEA.png">
