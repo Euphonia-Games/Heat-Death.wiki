@@ -27,5 +27,7 @@ The bloated carcass of an orbital cathedral. Once a shining bastion of technolog
 ***
 
 # KHORS
+<img align="left" width="200" height="200" src="https://github.com/Ph-ill/Heat-Death/raw/main/wiki/Solar%20System/KHORS.png">
 
 # BILA
+<img align="left" width="200" height="200" src="https://github.com/Ph-ill/Heat-Death/raw/main/wiki/Solar%20System/BILA.png">
