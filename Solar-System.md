@@ -19,7 +19,6 @@ Physis is the home of hero, after thousands of years of dropping temperatures on
 
 ***
 
-&nbsp;
 
 The bloated carcass of an orbital cathedral. Once a shining bastion of technological progress on Physis, it's original purpose now lost, the last few of it's creators took their final pilgrimage to the station from their malformed once-home millennia ago. It only serves to remind the remaining inhabitants of Physis that their final moments are being observed ambivalently from the heavens, deemed not worthy of salvation.
 
