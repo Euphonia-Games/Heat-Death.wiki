@@ -5,7 +5,7 @@
 
 &nbsp;
 
-Physis is the home of our hero. After thousands of years of dropping temperatures, only a small number of the planet's species survive. Those that have managed to stave off total annihilation have become unrecognizably barbaric.
+Physis is the home of our hero. After thousands of years of declining temperatures, only a small number of the planet's species survive. Those that have managed to stave off total annihilation have done so by becoming unrecognizably barbaric.
 
 &nbsp;
 
