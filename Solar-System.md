@@ -20,7 +20,7 @@ Physis is the home of our hero. After thousands of years of dropping temperature
 ***
 
 
-Arimaspea is a desolate husk of an orbital cathedral. Millennia ago, the last of its creators took their final pilgrimage to the station, forsaking their hopeless planet. Perhaps once a shining bastion of technological progress, its original purpose is now lost, and it serves as a cold and uncaring celestial observer of the suffering on Physis, tacitly communicating that no one is worthy of salvation.
+Arimaspea is a desolate husk of an orbital cathedral. Millennia ago, the last of its creators took their final pilgrimage to the station, forsaking their hopeless planet. Perhaps once a shining bastion of technological progress, its original purpose is now unknown. It instead serves as a cold and uncaring celestial observer of the suffering on Physis, tacitly communicating the indifference of the heavens.
 
 &nbsp;
 
