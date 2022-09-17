@@ -5,7 +5,7 @@
 
 &nbsp;
 
-Physis is the home of our hero. After thousands of years of dropping temperatures, only a small number of the planet's species survive. Those that remain are now barbaric shells of their former selves as they struggle to fight off extinction. 
+Physis is the home of our hero. After thousands of years of dropping temperatures, only a small number of the planet's species survive. Those that remain have become unrecognizably barbaric to avoid total annihilation. 
 
 &nbsp;
 
